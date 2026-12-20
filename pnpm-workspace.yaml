@@ -15,8 +15,8 @@ overrides:
   "@vscode/test-cli@0>minimatch": ^11.0.1
   "@vscode/vsce@4>minimatch": ^11.0.1
   "eslint@10>minimatch": ^11.0.1
-  "mocha@11>glob": ^14.0.2
-  "mocha@11>minimatch": ^11.0.1
+  "mocha@12>glob": ^14.0.6
+  "mocha@12>minimatch": ^11.0.8
   "npm-run-all@4>minimatch": ^11.0.1
   "test-exclude@8>glob": ^14.0.2
   "test-exclude@8>minimatch": ^11.0.1
